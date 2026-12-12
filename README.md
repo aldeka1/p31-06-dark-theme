@@ -6,22 +6,23 @@
 
 | | ФИО | GitHub |
 |---|---|---|
-| Номер команды | | |
-| Студент 1 | | |
-| Студент 2 | | |
+| Номер команды |7 |7 |
+| Студент 1 | Бахыт Алдияр Мараточи|aldeka1 |
+| Студент 2 |Половицын Даниил Анатольевич |vodka077110 |
 
 Тема нашего приложения (из задания 3): `впишите сюда`
 
 Ссылка на файл Figma команды (тот же файл, доступ «Anyone with the link → can view»):
 
+
 ```
-вставьте ссылку сюда
+https://www.figma.com/proto/tmImpRkZhH9AcDFUYg3LSe/Untitled?node-id=7-2&p=f&t=hW3cIPJlPjZbzZo6-0&scaling=scale-down&content-scaling=fixed&page-id=7%3A2&starting-point-node-id=65%3A4365
 ```
 
 Ссылка на прототип из задания 11 (доступ «Anyone with the link → can view»):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/proto/tmImpRkZhH9AcDFUYg3LSe/Untitled?node-id=65-4365&t=hW3cIPJlPjZbzZo6-0&scaling=scale-down&content-scaling=fixed&page-id=7%3A2&starting-point-node-id=65%3A4365
 ```
 
 ## Как устроен сегодняшний день

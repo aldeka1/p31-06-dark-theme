@@ -183,39 +183,39 @@ https://www.figma.com/proto/tmImpRkZhH9AcDFUYg3LSe/Untitled?node-id=65-4365&t=hW
 
 | № | Экран или компонент | Элемент | Что было (число и норма, если измеряли) | Пункт списка | Что сделали |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
+| 1 | S2 Главная, S4 Детали | Звезда на картинке | Синий #6B78F5 (Primary/400), которого нет в палитре задания 3 | 4 | Primary/400 → Primary/500 (#75445E) |
+| 2 | S1 Вход | Кнопка «Создать аккаунт» | Высота зоны нажатия 40, нужно 48 | 2 | Высота 40 → 48 |
+| 3 | S3 Каталог | Обводка чипов | Контраст 1.88 (#BDBDBD на #FFFFFF), нужно 3 | 1 | Neutral/300 → Neutral/500, контраст 4.81 |
+| 4 | S6 Успех | Круг с галочкой | Акцентная плашка вместо цвета успеха | 4 | Плашка → Semantic/Success BG, галочка → Semantic/Success |
+| 5 | S9 Ошибка | Значок ошибки | Серый значок не показывает, что это ошибка | 10 | Плашка → Semantic/Error BG, значок → Semantic/Error |  
 
 ## Тёмная палитра
 
 | Стиль | HEX |
 |---|---|
-| `Dark/Neutral/0` | |
-| `Dark/Neutral/50` | |
-| `Dark/Neutral/100` | |
-| `Dark/Neutral/300` | |
-| `Dark/Neutral/500` | |
-| `Dark/Neutral/700` | |
-| `Dark/Neutral/900` | |
-| `Dark/Primary/100` | |
-| `Dark/Primary/300` | |
-| `Dark/Primary/500` | |
-| `Dark/Primary/700` | |
-| `Dark/Primary/900` | |
+| Dark/Neutral/0 | #171719 |
+| Dark/Neutral/50 | #242427 |
+| Dark/Neutral/100 | #343438 |
+| Dark/Neutral/300 | #66666D |
+| Dark/Neutral/500 | #A0A0A7 |
+| Dark/Neutral/700 | #CDCDD2 |
+| Dark/Neutral/900 | #ECECEF |
+| Dark/Primary/100 | #3B2130 |
+| Dark/Primary/300 | #9E6182 |
+| Dark/Primary/500 | #D29DBA |
+| Dark/Primary/700 | #E4BED1 |
+| Dark/Primary/900 | #F5E0EB |
 
 ## Контраст тёмной темы
 
 | № | Текст | Фон | Контраст | AA (да / нет) |
 |---|---|---|---|---|
-| 1 | `Dark/Neutral/900` | `Dark/Neutral/0` | | |
-| 2 | `Dark/Neutral/500` | `Dark/Neutral/0` | | |
-| 3 | `Dark/Neutral/900` | `Dark/Neutral/50` | | |
-| 4 | `Dark/Neutral/500` | `Dark/Neutral/50` | | |
-| 5 | `Dark/Neutral/0` | `Dark/Primary/500` | | |
-| 6 | `Dark/Primary/700` | `Dark/Primary/100` | | |
+| 1 | Dark/Neutral/900 | Dark/Neutral/0 | 15.18 | да |
+| 2 | Dark/Neutral/500 | Dark/Neutral/0 | 6.89 | да |
+| 3 | Dark/Neutral/900 | Dark/Neutral/50 | 13.13 | да |
+| 4 | Dark/Neutral/500 | Dark/Neutral/50 | 5.96 | да |
+| 5 | Dark/Neutral/0 | Dark/Primary/500 | 7.90 | да |
+| 6 | Dark/Primary/700 | Dark/Primary/100 | 8.70 | да |
 
 ## Как сдать работу через GitHub
 
